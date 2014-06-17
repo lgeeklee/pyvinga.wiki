@@ -6,6 +6,9 @@ Example setup on Icinga 1:
 ![Host Group Service Grid](http://geeklee.co.uk/github/pyvinga1c.png)
 ![Host Group Service Grid](http://geeklee.co.uk/github/pyvinga1b.png)
 
+## Road Map
+The planned enhancements can be found [here](https://github.com/lgeeklee/pyvinga/wiki/Road-Map)
+
 ## Using this plug-in
 There are two methods for configuring this plug-in on each Icinga version
 
