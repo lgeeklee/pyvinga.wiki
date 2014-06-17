@@ -49,7 +49,7 @@ Here is a brief example configuration showing a host group, host and service:
 ![Host Group](http://geeklee.co.uk/github/pyvinga1g.png)
 
 **Host**<br/>
-
+![Host](http://geeklee.co.uk/github/pyvinga1i.png)
 
 **Service**<br/>
 ![Service](http://geeklee.co.uk/github/pyvinga1h.png)
