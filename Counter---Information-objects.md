@@ -15,12 +15,12 @@ datastore.ioread | Counter | Average number of read commands issued per second t
 datastore.iowrite | Counter | Average number of write commands issued per second to the datastore during the collection interval
 
 ## Host
-Counter/Info | Description
+Parameter | Counter/Info | Description
 --- | --- | ---
 core | Info | x
 
 ## Datastore
-Counter/Info | Description
+Parameter | Counter/Info | Description
 --- | --- | ---
-status | Info | x
-space | Info | x
+status | Info | Provides status of Datastore (e.g. green, yellow, red, grey). This can be used as the check_command for a Datastore host object (instead of ping)
+space | Info | Provides the used space of the Datastore
