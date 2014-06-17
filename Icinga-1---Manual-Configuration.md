@@ -55,6 +55,7 @@ Here is a brief example configuration showing a host group, host and service:
 ![Service](http://geeklee.co.uk/github/pyvinga1h.png)
 
 The above example will produce the following Icinga 1 output:
+
 ![Host Group Grid](http://geeklee.co.uk/github/pyvinga1j.png)
 
 ![Host and Service Detail for Host Group](http://geeklee.co.uk/github/pyvinga1k.png)
