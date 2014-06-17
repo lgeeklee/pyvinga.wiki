@@ -22,5 +22,5 @@ core | Info | x
 ## Datastore
 Counter/Info | Description
 --- | --- | ---
-status | Info | Provides status of Datastore (e.g. green, yellow, red, grey).  
-space | Info | Provides the used space of the Datastore
+status | Info | x
+space | Info | x
