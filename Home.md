@@ -7,8 +7,12 @@ Example setup:
 ![Host Group Service Grid](http://geeklee.co.uk/github/pyvinga1b.png)
 
 ## Using this plug-in
-There are three methods for configuring this plug-in
+There are two methods for configuring this plug-in on each Icinga version
 
-1. Using the pyvinga.py script in isolation and [pyvinga Manual Configuration](https://github.com/lgeeklee/pyvinga/wiki/pyvinga-Manual-Configuration) everything
+### Icinga 1
+1. Using the pyvinga.py script in isolation and [manually configuring](https://github.com/lgeeklee/pyvinga/wiki/pyvinga-Manual-Configuration) everything
 1. Use the script supplied in the icinga1-setup directory [Work In Progress]
+
+### Icinga 2
+1. Using the pyvinga.py script in isolation and [manually configuring](https://github.com/lgeeklee/pyvinga/wiki/pyvinga-Manual-Configuration) everything [Not Started]
 1. Use the script supplied in the icinga2-setup directory [Not Started]
