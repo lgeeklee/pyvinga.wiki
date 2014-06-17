@@ -4,6 +4,6 @@ This plug-in allows you to monitor your vSphere environment from Icinga.  It all
 ## Using this plug-in
 There are three methods for configuring this plug-in
 
-1. Using the pyvinga.py script in isolation and manually configure everything
+1. Using the pyvinga.py script in isolation and [pyvinga Manual Configuration](https://github.com/lgeeklee/pyvinga/wiki/pyvinga-Manual-Configuration) everything
 1. Use the script supplied in the icinga1-setup directory [Work In Progress]
 1. Use the script supplied in the icinga2-setup directory [Not Started]
