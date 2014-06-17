@@ -5,7 +5,7 @@ These are the objects currently offered:
 Parameter | Counter/Info | Description
 --- | --- | ---
 core | Info | Provides descriptive information on the VM (Notes, OS type, vCPU count, Memory)
-status | Info | Provides status of VM (e.g. green, yellow
+status | Info | Provides status of VM (e.g. green, yellow, red, grey)
 cpu.ready | Counter | Percentage of time that the virtual machine was ready but could not get scheduled to run on the physical CPU
 cpu.usage | Counter | CPU usage as a percentage during the interval
 mem.active | Counter | Amount of memory that is actively used as estimated by VMkernel based on recently touched memory pages
@@ -22,5 +22,5 @@ core | Info | x
 ## Datastore
 Counter/Info | Description
 --- | --- | ---
-status | Info | x
-space | Info | x
+status | Info | Provides status of Datastore (e.g. green, yellow, red, grey).  This can be used as the check_command for a Datastore host object (instead of ping)
+space | Info | Provides the used space of the Datastore
