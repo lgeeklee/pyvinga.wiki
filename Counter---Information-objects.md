@@ -17,7 +17,7 @@ datastore.iowrite | Counter | Average number of write commands issued per second
 ## Host
 Parameter | Counter/Info | Description
 --- | --- | ---
-core | Info | x
+core | Info | Provides descriptive information on the Host(Model, CPU details, Cores, Logical Procs)
 
 ## Datastore
 Parameter | Counter/Info | Description
