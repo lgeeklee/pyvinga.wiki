@@ -22,5 +22,5 @@ core | Info | x
 ## Datastore
 Counter/Info | Description
 --- | --- | ---
-status | Info | Provides status of Datastore (e.g. green, yellow, red, grey).  This can be used as the check_command for a Datastore host object (instead of ping)
+status | Info | Provides status of Datastore (e.g. green, yellow, red, grey).  
 space | Info | Provides the used space of the Datastore
