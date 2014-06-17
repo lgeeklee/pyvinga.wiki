@@ -1,4 +1,4 @@
-# pyvinga Manual Configuration - Icinga 1
+# Icinga 1 - Manual Configuration
 ## Security
 The user requesting performance statistics and access to properties only needs read-only rights.
 
