@@ -3,21 +3,55 @@
 The user requesting performance statistics and access to properties only needs read-only rights.
 
 ### ESXi
-1. Create a new local user (e.g. svc-pyvinga)
-1. Add this user to a read-only group
+* Create a new local user (e.g. svc-pyvinga)
+* Add this user to a read-only group
 
 ### vCenter
-1. Assign a user from an authentication domain to the read-only role
+* Assign a user from an authentication domain to the read-only role
+
+## Clone
+* Clone this repository to your location of choice (e.g. /opt)<br/>
+`sudo git clone https://github.com/lgeeklee/pyvinga.git`
+* Change the owner of the pyvinga folder to `root:nagios` (or `root:icinga` depending on installation)
 
 ## Icinga User Variables
-1. Create a new cfg file in your Icinga objects directory (e.g. /etc/icinga/objects/vi_vars.cfg in Ubuntu).
-1. Create paired user/password variables for your ESXi hosts and/or vCenter instances. Start at USER3, e.g.
+* Create a new cfg file in your Icinga objects directory (e.g. /etc/icinga/objects/vi_vars.cfg in Ubuntu).
+* Create paired user/password variables for your ESXi hosts and/or vCenter instances. Start at USER3, e.g.
 
-`$USER3$=svc-pyvinga
+`$USER3$=svc-pyvinga`<br/>
+`$USER4$=myp4ssword`
 
-$USER4$=myp4ssword`
+TIP: You may only need one username variable if this is the same for each host/vCenter.
 
-1. Set the owner of this file to be root:nagios (or root:icinga depending on installation)
+* Set the owner of this file to be `root:nagios` (or `root:icinga` depending on installation)<br/>
 TIP: check the owner of the icinga/resource.cfg and set it to the same as this.
-1. Set the permissions of this file to 640 (rw-r----)
+* Set the permissions of this file to `640` (rw-r----)
+
+## Icinga Command(s)
+You'll also need to set up one or more Icinga command objects.  The number you set up depends on the combination of user/passwords you have (e.g. different across hosts or between vCenter and ESXi)
+
+* Create a new cfg file in your Icinga objects directory (e.g. /etc/icinga/objects/vi_commands.cfg in Ubuntu).
+* Copy the following command, replacing /opt/pyvinga with the location you cloned this repository)
+
+![Icinga Command Object](http://geeklee.co.uk/github/pyvinga1f.png)
+
+This command is called with the following variables:
+* $ARG1$ - This should be the ESXi host or vCenter server FQDN
+* $ARG2$ - This is the type of entity being requested (e.g. vm, host or datastore)
+* $ARG3$ - This is the counter/information object name being requested (e.g. core, mem.active)
+
+TIP: A full list of counter/information objects can be found here.
+
+## Icinga Host, Service Objects
+Here is a brief example configuration showing a host group, host and service:
+
+**Host Group**<br/>
+![Host Group](http://geeklee.co.uk/github/pyvinga1g.png)
+
+**Host**<br/>
+![Host](http://geeklee.co.uk/github/pyvinga1i.png)
+
+**Service**<br/>
+![Service](http://geeklee.co.uk/github/pyvinga1h.png)
+
 
