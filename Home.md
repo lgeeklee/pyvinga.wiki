@@ -1,6 +1,10 @@
 # pyvinga wiki
 ## Introduction
 This plug-in allows you to monitor your vSphere environment from Icinga.  It allows you to connect to individual ESXi hosts or centralised vCenter servers.
+
+Example setup:
+![Host Group Service Grid](http://geeklee.co.uk/github/pyvinga1b.png)
+
 ## Using this plug-in
 There are three methods for configuring this plug-in
 
