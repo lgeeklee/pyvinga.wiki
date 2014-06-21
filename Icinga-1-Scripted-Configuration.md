@@ -1,4 +1,4 @@
-# Icinga 1 - Manual Configuration
+# Icinga 1 - Scriped Configuration
 ## Security
 The user requesting performance statistics and access to properties only needs read-only rights.
 
@@ -42,4 +42,4 @@ TIP: check the owner of the icinga/resource.cfg and set it to the same as this.
 
 Example small vCenter hierarchy:
 
-![Example small vCenter hierarchy](http://www.geeklee.co.uk/github/pyvingal.png)
+![Example small vCenter hierarchy](http://www.geeklee.co.uk/github/pyvinga1l.png)
