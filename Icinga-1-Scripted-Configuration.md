@@ -32,10 +32,10 @@ TIP: check the owner of the icinga/resource.cfg and set it to the same as this.
 * Change to the icinga1-setup directory (e.g. '$ cd /opt/pyvinga/icinga1-setup')
 * Run (with sudo) the vi-setup command against an ESXi host or vCenter instance (the entity name):
 
-'$ sudo python vi_setup.py -e <entity_name> -u <user> -p <password>
+`$ sudo python vi_setup.py -e <entity_name> -u <user> -p <password>`
 
 * If you then browse to /etc/icinga/objects there should be a set of .cfg files.  For vCenter they are grouped by Datacenter name (with a file for the hostgroups config, services config and host config)
 
 * Restart Icinga 
 
-'sudo service icinga restart' (on Ubuntu)
+`sudo service icinga restart` (on Ubuntu)
