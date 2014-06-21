@@ -29,7 +29,7 @@ TIP: check the owner of the icinga/resource.cfg and set it to the same as this.
 
 ## Icinga Commands and Objects
 
-* Change to the icinga1-setup directory (e.g. '$ cd /opt/pyvinga/icinga1-setup')
+* Change to the icinga1-setup directory (e.g. `$ cd /opt/pyvinga/icinga1-setup`)
 * Run (with sudo) the vi-setup command against an ESXi host or vCenter instance (the entity name):
 
 `$ sudo python vi_setup.py -e <entity_name> -u <user> -p <password>`
