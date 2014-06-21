@@ -39,3 +39,7 @@ TIP: check the owner of the icinga/resource.cfg and set it to the same as this.
 * Restart Icinga 
 
 `sudo service icinga restart` (on Ubuntu)
+
+Example small vCenter hierarchy:
+
+![Example small vCenter hierarchy](http://www.geeklee.co.uk/github/pyvingal.png)
