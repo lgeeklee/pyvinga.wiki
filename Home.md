@@ -14,7 +14,7 @@ There are two methods for configuring this plug-in on each Icinga version
 
 ### Icinga 1
 1. Using the pyvinga.py script in isolation and [manually configuring](https://github.com/lgeeklee/pyvinga/wiki/pyvinga-Manual-Configuration) everything
-1. Use the script supplied in the icinga1-setup directory [Work In Progress]
+1. Using the vi_setup.py script in the icinga1-setup directory to have a [scripted configuration](https://github.com/lgeeklee/pyvinga/wiki/pyvinga-Scripted-Configuration).
 
 ### Icinga 2
 1. Using the pyvinga.py script in isolation and manually configuring everything [Not Started]
