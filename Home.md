@@ -13,8 +13,8 @@ The planned enhancements can be found [here](https://github.com/lgeeklee/pyvinga
 There are two methods for configuring this plug-in on each Icinga version
 
 ### Icinga 1
-1. Using the pyvinga.py script in isolation and [manually configuring](https://github.com/lgeeklee/pyvinga/wiki/pyvinga-Manual-Configuration) everything
-1. Using the vi_setup.py script in the icinga1-setup directory to have a [scripted configuration](https://github.com/lgeeklee/pyvinga/wiki/pyvinga-Scripted-Configuration).
+1. Using the pyvinga.py script in isolation and [manually configuring](https://github.com/lgeeklee/pyvinga/wiki/Icinga-1-Manual-Configuration) everything
+1. Using the vi_setup.py script in the icinga1-setup directory to have a [scripted configuration](https://github.com/lgeeklee/pyvinga/wiki/Icinga-1-Scripted-Configuration).
 
 ### Icinga 2
 1. Using the pyvinga.py script in isolation and manually configuring everything [Not Started]
