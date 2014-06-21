@@ -12,6 +12,11 @@ The planned enhancements can be found [here](https://github.com/lgeeklee/pyvinga
 ## Using this plug-in
 There are two methods for configuring this plug-in on each Icinga version
 
+## Before you begin
+Install the [pyVmomi library](https://github.com/vmware/pyvmomi) using pip.
+
+`$ sudo pip install pyvmomi`
+
 ### Icinga 1
 1. Using the pyvinga.py script in isolation and [manually configuring](https://github.com/lgeeklee/pyvinga/wiki/Icinga-1-Manual-Configuration) everything
 1. Using the vi_setup.py script in the icinga1-setup directory to have a [scripted configuration](https://github.com/lgeeklee/pyvinga/wiki/Icinga-1-Scripted-Configuration).
