@@ -24,3 +24,9 @@ Parameter | Counter/Info | Description
 --- | --- | ---
 status | Info | Provides status of Datastore (e.g. green, yellow, red, grey). This can be used as the check_command for a Datastore host object (instead of ping)
 space | Info | Provides the used space of the Datastore
+
+## Cluster
+Parameter | Counter/Info | Description
+--- | --- | ---
+status | Info | Provides status of Cluster (e.g. green, yellow, red, grey). This can be used as the check_command for a Cluster host object (instead of ping)
+
