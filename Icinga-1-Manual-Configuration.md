@@ -40,7 +40,7 @@ This command is called with the following variables:
 * $ARG2$ - This is the type of entity being requested (e.g. vm, host or datastore)
 * $ARG3$ - This is the counter/information object name being requested (e.g. core, mem.active)
 
-All these variables are supplied as part of the service/object check_command/command directives.
+NOTE: All these variables are supplied as part of the service/object check_command directives later.
 
 TIP: A full list of counter/information objects can be found [here](https://github.com/lgeeklee/pyvinga/wiki/Counter---Information-objects).
 
