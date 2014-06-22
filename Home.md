@@ -9,13 +9,13 @@ Example setup on Icinga 1:
 ## Road Map
 The planned enhancements can be found [here](https://github.com/lgeeklee/pyvinga/wiki/Road-Map)
 
-## Using this plug-in
-There are two methods for configuring this plug-in on each Icinga version
-
 ## Before you begin
 Install the [pyVmomi library](https://github.com/vmware/pyvmomi) using pip.
 
 `$ sudo pip install pyvmomi`
+
+## Using this plug-in
+There are two methods for configuring this plug-in on each Icinga version
 
 ### Icinga 1
 1. Using the pyvinga.py script in isolation and [manually configuring](https://github.com/lgeeklee/pyvinga/wiki/Icinga-1-Manual-Configuration) everything
