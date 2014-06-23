@@ -4,10 +4,10 @@ The user requesting performance statistics and access to properties only needs r
 
 ### ESXi
 * Create a new local user (e.g. svc-pyvinga)
-* Add this user to a read-only group
+* Add a permission to the ESXi host that contains the new local user and the Read-only role
 
 ### vCenter
-* Assign a user from an authentication domain to the read-only role
+* Add a permission to the vCenter hierarchy that contains a user from an authentication domain and the Read-only role
 
 ## Clone
 * Clone this repository to your location of choice (e.g. /opt)<br/>
