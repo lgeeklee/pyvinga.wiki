@@ -35,6 +35,10 @@ You'll also need to set up one or more Icinga command objects.  The number you s
 
 ![Icinga Command Object](http://geeklee.co.uk/github/pyvinga1f1.png)
 
+The command line for Icinga is:
+
+`/opt/pyvinga/pyvinga.py -s $ARG1$ -u $USER3$ -p $USER4$ -n $ARG2$ -e '$HOSTNAME$' -r $ARG3$ -w $ARG4$ -c $ARG5$`
+
 This command is called with the following variables:
 * $ARG1$ - This should be the ESXi host or vCenter server FQDN
 * $ARG2$ - This is the type of entity being requested (e.g. vm, host or datastore)
