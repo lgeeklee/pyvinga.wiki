@@ -22,5 +22,5 @@ There are two methods for configuring this plug-in on each Icinga version
 1. Using the vi_setup.py script in the icinga1-setup directory to have a [scripted configuration](https://github.com/lgeeklee/pyvinga/wiki/Icinga-1-Scripted-Configuration).
 
 ### Icinga 2
-1. Using the pyvinga.py script in isolation and manually configuring everything [Not Started]
-1. Use the script supplied in the icinga2-setup directory [Not Started]
+1. Using the pyvinga.py script in isolation and manually configuring everything [Article not started]
+1. Use the script supplied in the icinga2-setup directory [Article * script not started]
