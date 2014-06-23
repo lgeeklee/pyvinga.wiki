@@ -1,8 +1,11 @@
 # Road Map
 ### Priority 1
-* Option to specify custom warning and critical values in command
 * Comments
+* Performance data passed back to Icinga
 
 ### Priority 2
-* Performance data passed back to Icinga
 * Icinga 2 testing, documentation
+
+### Completed
+* Added ability to supply custom warning and values to command definitions (23/06/2014)
+* Added vCenter scripted configuration for vCenter on Icinga 1 (21/06/2014)
