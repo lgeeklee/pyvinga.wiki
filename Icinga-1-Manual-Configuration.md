@@ -33,7 +33,7 @@ You'll also need to set up one or more Icinga command objects.  The number you s
 * Create a new cfg file in your Icinga objects directory (e.g. /etc/icinga/objects/vi_commands.cfg in Ubuntu).
 * Copy the following command, replacing /opt/pyvinga with the location you cloned this repository)
 
-![Icinga Command Object](http://geeklee.co.uk/github/pyvinga1f.png)
+![Icinga Command Object](http://geeklee.co.uk/github/pyvinga1f1.png)
 
 This command is called with the following variables:
 * $ARG1$ - This should be the ESXi host or vCenter server FQDN
