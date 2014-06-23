@@ -43,3 +43,38 @@ TIP: check the owner of the icinga/resource.cfg and set it to the same as this.
 Example small vCenter hierarchy:
 
 ![Example small vCenter hierarchy](http://www.geeklee.co.uk/github/pyvinga1l.png)
+
+## Counter Defaults 
+The following defaults are placed into the command definitions as part of this scripted configuration:
+
+# Counter/Information objects
+These are the objects currently offered:
+
+##Virtual Machine
+Parameter | Warning | Critical
+--- | Warning | Critical 
+core | 0 (N/A) | 0 (N/A)
+status | 0 (N/A) | 0 (N/A)
+cpu.ready | 5 (%) | 10 (%)
+cpu.usage | 50 (%) | 90 (%)
+mem.active | 80 (%) | 90 (%)
+mem.shared | 98 (%) | 99 (%)
+mem.balloon | 50 (%) | 60 (%)         
+datastore.ioread | Not Used | Not Used
+datastore.iowrite | Not USed | Not Used
+
+## Host
+Parameter | Counter/Info | Description
+--- | --- | ---
+core | 0 (N/A) | 0 (N/A)
+
+## Datastore
+Parameter | Counter/Info | Description
+--- | --- | ---
+status | 0 (N/A) | 0 (N/A)
+space | 75 (%) | 85 (%)
+
+## Cluster
+Parameter | Counter/Info | Description
+--- | --- | ---
+status | 0 (N/A) | 0 (N/A)
