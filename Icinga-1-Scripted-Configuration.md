@@ -47,9 +47,6 @@ Example small vCenter hierarchy:
 ## Counter Defaults 
 The following defaults are placed into the command definitions as part of this scripted configuration:
 
-# Counter/Information objects
-These are the objects currently offered:
-
 ##Virtual Machine
 Parameter | Warning | Critical
 --- | --- | ---
