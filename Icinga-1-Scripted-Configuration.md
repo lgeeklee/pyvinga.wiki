@@ -34,7 +34,7 @@ TIP: check the owner of the icinga/resource.cfg and set it to the same as this.
 
 `$ sudo python vi_setup.py -e <entity_name> -u <user> -p <password>`
 
-* If you then browse to /etc/icinga/objects there should be a set of .cfg files.  For vCenter they are grouped by Datacenter name (with a file for the hostgroups config, services config and host config)
+* If you then browse to /etc/icinga/objects there should be a set of .cfg files.  For vCenter they are grouped by Datacenter name (with a file for the hostgroups config and host config) and a single file for defined services.
 
 * Restart Icinga 
 
