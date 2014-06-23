@@ -2,8 +2,8 @@
 These are the objects currently offered:
 
 ##Virtual Machine
-Parameter | Counter/Info | Description
---- | --- | ---
+Parameter | Counter/Info | Description | Warning | Critical
+--- | --- | --- | --- | ---
 core | Info | Provides descriptive information on the VM (Notes, OS type, vCPU count, Memory)
 status | Info | Provides status of VM (e.g. green, yellow, red, grey)
 cpu.ready | Counter | Percentage of time that the virtual machine was ready but could not get scheduled to run on the physical CPU
