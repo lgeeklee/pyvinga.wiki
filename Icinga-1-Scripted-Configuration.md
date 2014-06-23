@@ -52,7 +52,7 @@ These are the objects currently offered:
 
 ##Virtual Machine
 Parameter | Warning | Critical
---- | Warning | Critical 
+--- | --- | ---
 core | 0 (N/A) | 0 (N/A)
 status | 0 (N/A) | 0 (N/A)
 cpu.ready | 5 (%) | 10 (%)
