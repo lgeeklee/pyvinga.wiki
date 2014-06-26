@@ -57,8 +57,9 @@ cpu.usage | 50 (%) | 90 (%)
 mem.active | 80 (%) | 90 (%)
 mem.shared | 98 (%) | 99 (%)
 mem.balloon | 50 (%) | 60 (%)         
-datastore.ioread | Not Used | Not Used
-datastore.iowrite | Not USed | Not Used
+datastore.io | 250 (IOPS) | 500 (IOPS)
+datastore.latency | 10 (ms) | 20 (ms)
+network.usage | 10 (Mbps) | 100 (Mbps)
 
 ## Host
 Parameter | Counter/Info | Description
