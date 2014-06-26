@@ -42,7 +42,7 @@ TIP: check the owner of the icinga/resource.cfg and set it to the same as this.
 
 Example small vCenter hierarchy:
 
-![Example small vCenter hierarchy](http://www.geeklee.co.uk/github/pyvinga1l.png)
+![Example small vCenter hierarchy](http://www.geeklee.co.uk/github/pyvinga1l2.png)
 
 ## Counter Defaults 
 The following defaults are placed into the command definitions as part of this scripted configuration:
