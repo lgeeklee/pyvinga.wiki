@@ -6,7 +6,8 @@ Example setup on Icinga 1:
 ![Host Group Service Grid](http://geeklee.co.uk/github/pyvinga1c.png)
 ![Host Group Service Grid](http://geeklee.co.uk/github/pyvinga1b.png)
 
-Example performance with Icinga 1 and PNP4Nagios
+Example performance graphds with Icinga 1 and PNP4Nagios
+
 ![Host Group Service Grid](http://geeklee.co.uk/github/vmtest01-memactive.png)
 ![Host Group Service Grid](http://geeklee.co.uk/github/vmtest01-dslat.png)
 
