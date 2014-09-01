@@ -5,6 +5,8 @@ This plug-in allows you to monitor your vSphere environment from Icinga.  It all
 Example setup on Icinga 1:
 ![Host Group Service Grid](http://geeklee.co.uk/github/pyvinga1c.png)
 ![Host Group Service Grid](http://geeklee.co.uk/github/pyvinga1b.png)
+![Host Group Service Grid](http://geeklee.co.uk/github/vmtest01-memactive.png)
+![Host Group Service Grid](http://geeklee.co.uk/github/vmtest01-dslat.png)
 
 ## Road Map
 The planned enhancements can be found [here](https://github.com/lgeeklee/pyvinga/wiki/Road-Map)
