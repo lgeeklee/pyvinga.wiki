@@ -63,17 +63,17 @@ datastore.latency | 10 (ms) | 20 (ms)
 network.usage | 10 (Mbps) | 100 (Mbps)
 
 ## Host
-Parameter | Counter/Info | Description
+Parameter | Warning | Critical
 --- | --- | ---
 core | 0 (N/A) | 0 (N/A)
 
 ## Datastore
-Parameter | Counter/Info | Description
+Parameter | Warning | Critical
 --- | --- | ---
 status | 0 (N/A) | 0 (N/A)
 space | 75 (%) | 85 (%)
 
 ## Cluster
-Parameter | Counter/Info | Description
+Parameter | Warning | Critical
 --- | --- | ---
 status | 0 (N/A) | 0 (N/A)
