@@ -5,6 +5,7 @@
 * Icinga 2 testing, documentation
 
 ### Completed
+* Added Host CPU and Memory usage to checks. (11/03/2015)
 * Performance data passed back to Icinga. (28/08/2014)
 * Comments added to both scripts to help readability of functions. (11/07/2014)
 * Added additional datastore counters for IO and latency.  Added network usage counter. (26/06/2014)
