@@ -19,6 +19,8 @@ network.usage | Counter | Number of packets received and transmitted during the 
 Parameter | Counter/Info | Description
 --- | --- | ---
 core | Info | Provides descriptive information on the Host(Model, CPU details, Cores, Logical Procs)
+cpu.usage | Info | Provides CPU usage as a percentage of overall use
+mem.usage | Info | Provides Memory usage a percentage of overall use
 
 ## Datastore
 Parameter | Counter/Info | Description
