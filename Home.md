@@ -4,7 +4,8 @@ This plug-in allows you to monitor your vSphere environment from Icinga.  It all
 
 Example setup on Icinga 1:
 ![Host Group Service Grid](http://geeklee.co.uk/github/pyvinga1c.png)
-![Host Group Service Grid](http://geeklee.co.uk/github/pyvinga-demo1.png)
+![Cluster Group Service Grid](http://geeklee.co.uk/github/pyvinga-demo1.png)
+![Datastore Group Service Grid](http://geeklee.co.uk/github/pyvinga-demo3.png)
 
 Example performance graphs with Icinga 1 and PNP4Nagios
 
