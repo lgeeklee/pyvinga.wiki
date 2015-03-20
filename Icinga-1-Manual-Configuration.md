@@ -24,7 +24,7 @@ The user requesting performance statistics and access to properties only needs r
 TIP: You may only need one username variable if this is the same for each host/vCenter.
 
 * Set the owner of this file to be `root:nagios` (or `root:icinga` depending on installation)<br/>
-TIP: check the owner of the icinga/resource.cfg and set it to the same as this.
+TIP: check the owner of the icinga/resource.cfg and set the owner of vi_vars.cfg to the same as resource.cfg.
 * Set the permissions of this file to `640` (rw-r----)
 
 ## Icinga Command(s)
